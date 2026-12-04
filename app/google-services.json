@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1044935491828",
+    "project_id": "skillswap-campus-1a5f5",
+    "storage_bucket": "skillswap-campus-1a5f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1044935491828:android:dc429a7e41e76f83ef5ea1",
+        "android_client_info": {
+          "package_name": "com.example.skillswapcampus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBop1l94L1JTkd2FMhyFAItO4NVVBCPVUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

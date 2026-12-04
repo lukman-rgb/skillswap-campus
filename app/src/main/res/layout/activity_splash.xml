@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_app"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!-- Logo App -->
+    <ImageView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:background="@drawable/bg_circle_light"
+        android:contentDescription="Logo SkillSwap"
+        android:padding="22dp"
+        android:src="@drawable/ic_skillswap_logo"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Title: Selamat datang di SkillSwap -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selamat datang di SkillSwap"
+        android:textColor="@color/text_dark"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"
+        android:gravity="center" />
+
+    <!-- Kalimat pendukung yang ramah dan natural -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Tukar keahlian, belajar bareng, dan tumbuh bersama teman kampus."
+        android:textColor="@color/text_muted"
+        android:textSize="15sp"
+        android:layout_marginBottom="36dp"
+        android:lineSpacingExtra="4dp" />
+
+    <!-- Loading Indicator -->
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@color/primary_purple"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Teks status kecil -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Memuat ruang tukar skill..."
+        android:textColor="@color/primary_purple"
+        android:textSize="13sp" />
+
+</LinearLayout>
